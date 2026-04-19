@@ -1,0 +1,7 @@
+vim/plugged/
+vim/pack/
+vim/colors/
+.netrwhist
+*.swp
+*.swo
+.DS_Store
